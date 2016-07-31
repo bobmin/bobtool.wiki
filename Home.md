@@ -1,4 +1,4 @@
 Welcome to the bobtool wiki!
 
-https://jcp.org/en/jsr/detail?id=296
-https://jcp.org/en/jsr/detail?id=377
+* https://jcp.org/en/jsr/detail?id=296
+* https://jcp.org/en/jsr/detail?id=377
